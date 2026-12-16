@@ -6,5 +6,13 @@ public class ReadFilesTester {
         ReadFiles.printFirstRecord("grades.txt");
         ReadFiles.printAllLines("grades.txt");
         ReadFiles.fileContains("lorem.txt", "cat");
+
+        ReadFiles.countLines("grades.txt");
+         ReadFiles.countTokens("lorem.txt");
+        ReadFiles.countTokensLongerThan("lorem.txt", 3);
     }
+
+  
+
+
 }
