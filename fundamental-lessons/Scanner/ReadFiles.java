@@ -179,4 +179,21 @@ public class ReadFiles {
      * Tools:   hasNext(), next(), nextInt(), building a new list with add(obj)
      */
 
+    // ----- SAMPLE SOLUTION -----
+    // public static ArrayList<String> passing(String filename, int cutoff) throws IOException {
+    //     Scanner s = new Scanner(new File(filename));
+    //     ArrayList<String> result = new ArrayList<>();
+    //     while (s.hasNext()) {
+    //       String name = s.next();
+    //       int score = s.nextInt();
+    //       if (score >= cutoff) {
+    //              result.add(name);
+             }
+    //     }
+    //     s.close();
+    //     System.out.println(result);
+    //     return result;
+    // }
+
+
 }
